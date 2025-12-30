@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.assignment">
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Matcha App"
+        android:theme="@style/Theme.Assignment">
+
+        <!-- 1️⃣ Login (START SCREEN) -->
+        <activity
+            android:name=".login"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- 2️⃣ Main Screen -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- 3️⃣ Matcha Screen (Optional) -->
+        <activity
+            android:name=".matcha"
+            android:exported="false" />
+
+        <!-- 4️⃣ Products Screen -->
+        <activity
+            android:name=".ProductActivity"
+            android:exported="false" />
+
+        <!-- 5️⃣ Registration Screen -->
+        <activity
+            android:name=".registration"
+            android:exported="false" />
+        <activity android:name=".payment" />
+
+
+
+
+    </application>
+
+</manifest>

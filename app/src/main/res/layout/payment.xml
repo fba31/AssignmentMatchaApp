@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/txtSummary"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textSize="18sp"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- PAY BUTTON -->
+        <Button
+            android:id="@+id/btnPay"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Pay"/>
+
+        <!-- BACK TO PRODUCTS -->
+        <Button
+            android:id="@+id/btnBackProducts"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Back to Products"
+            android:layout_marginTop="8dp"/>
+
+        <!-- LOG OUT -->
+        <Button
+            android:id="@+id/btnLogout"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Log out"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
